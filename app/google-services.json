@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "976072192335",
+    "firebase_url": "https://fir-f619e-default-rtdb.firebaseio.com",
+    "project_id": "fir-f619e",
+    "storage_bucket": "fir-f619e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976072192335:android:0be1cc3af04fdaf579953a",
+        "android_client_info": {
+          "package_name": "com.rajvdroid.demo_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbyvLxFElWYBO0XAQw7fyYqHdKSW06SiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
